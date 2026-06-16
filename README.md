@@ -32,15 +32,17 @@
 - 官方文档：<https://v2.hysteria.network/>
 - 中文文档：<https://v2.hysteria.network/zh/>
 
-基本命令示例：
+客户端模式：
 
-\`\`\`cmd
-:: 客户端模式
+```cmd
 hysteria-win7-x86.exe client -c config.yaml
+```
 
-:: 查看版本
+查看版本：
+
+```cmd
 hysteria-win7-x86.exe version
-\`\`\`
+```
 
 ---
 
@@ -56,11 +58,11 @@ hysteria-win7-x86.exe version
 
 ## 自行编译
 
-本版本可完全复现，编译脚本见仓库内 [\`build-win7.sh\`](build-win7.sh)。简要步骤：
+本版本可完全复现，编译脚本见仓库内 [build-win7.sh](build-win7.sh)。简要步骤：
 
 1. 在 Linux 上安装 [go-legacy-win7](https://github.com/thongtech/go-legacy-win7) 工具链
 2. 克隆官方 [apernet/hysteria](https://github.com/apernet/hysteria)
-3. 设置 \`GOOS=windows GOARCH=386 CGO_ENABLED=0\` 交叉编译
+3. 设置 `GOOS=windows GOARCH=386 CGO_ENABLED=0` 交叉编译
 
 详细命令见编译脚本。
 
@@ -70,9 +72,9 @@ hysteria-win7-x86.exe version
 
 本项目遵循上游 Hysteria 的 **MIT 许可证**，完整许可证见 [LICENSE](LICENSE)。
 
-\`\`\`
+```
 Copyright (c) 2023 Aperture Internet Laboratory
-\`\`\`
+```
 
 本仓库未修改任何源代码，仅提供使用不同工具链编译的二进制文件。所有版权归原作者所有。
 
